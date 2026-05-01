@@ -136,7 +136,7 @@ npm run lint     # Run ESLint
 
 ## 🌐 Deployment
 
-This app is optimized for **Vercel**:
+This app is optimized for  **Vercel**:
 
 ```bash
 npm run build
